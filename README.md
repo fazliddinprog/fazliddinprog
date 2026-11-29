@@ -13,10 +13,10 @@
 
 ### 👨‍💻 Men haqimda (About Me)
 
-- 🔭 Hozirda **[Loyiha nomi]** ustida ishlayapman
+- 🔭 Hozirda **[MaktabTest]** ustida ishlayapman
 - 🌱 Chuqurroq o'rganyapman: **Backend arxitektura, Cloud va AI**
 - 💬 Mendan **Python, JavaScript, React, Node.js** haqida so'rashingiz mumkin
-- 📫 Bog'lanish uchun: **[emailingiz@gmail.com]**
+- 📫 Bog'lanish uchun: @vvebuzb
 - ⚡ Qiziqishlarim: **Toza kod (Clean Code), algoritmlar va yangi texnologiyalar**
 
 ---
@@ -45,13 +45,13 @@
 ### 🌐 Ijtimoiy tarmoqlar
 
 <div align="center">
-  <a href="https://t.me/TELEGRAM_USERNAME" target="_blank">
+  <a href="https://t.me/vvebuzb" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/LINKEDIN_USERNAME" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://instagram.com/INSTAGRAM_USERNAME" target="_blank">
+  <a href="https://instagram.com/vvebuzb" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </div>
