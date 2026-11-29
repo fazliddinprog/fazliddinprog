@@ -13,10 +13,10 @@
 
 ### 👨‍💻 Men haqimda (About Me)
 
-- 🔭 Hozirda **[MaktabTest]** ustida ishlayapman
+- 🔭 Hozirda MaktabTEst ustida ishlayapman
 - 🌱 Chuqurroq o'rganyapman: **Backend arxitektura, Cloud va AI**
 - 💬 Mendan **Python, JavaScript, React, Node.js** haqida so'rashingiz mumkin
-- 📫 Bog'lanish uchun: @vvebuzb
+- 📫 Bog'lanish uchun: t.me/vvebuzb
 - ⚡ Qiziqishlarim: **Toza kod (Clean Code), algoritmlar va yangi texnologiyalar**
 
 ---
@@ -29,15 +29,14 @@
 
 ---
 
-### 📊 GitHub Statistikam
+### 🐍 Contribution Snake
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 ---
